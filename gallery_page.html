@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memories of Us</title>
+    <link rel="stylesheet" href="style_gallery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+        <h1>Memories of Us</h1>
+        <p>I hope you like it! I tried my best. (Aku baru sadar kita jarang foto bareng wkwk.)</p>
+    </div>
+
+    <div class="gallery-container">
+        <div class="polaroid-grid">
+            <div class="polaroid-frame animate-on-scroll" data-delay="0">
+                <img src="img/canteen2.jpg" alt="Memory Photo 1">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="50">
+                <img src="img/fotbar1.jpg" alt="Memory Photo 2">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="100">
+                <img src="img/canteen.jpg" alt="Memory Photo 3">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="150">
+                <img src="img/discord.jpg" alt="Memory Photo 4">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="200">
+                <img src="img/fotbar2.jpg" alt="Memory Photo 5">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="250">
+                <img src="img/vidcall.jpg" alt="Memory Photo 6">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="300">
+                <img src="img/you.jpg" alt="Memory Photo 7">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="350">
+                <img src="img/temenin aku.jpg" alt="Memory Photo 8">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="400">
+                <img src="img/doing trend.jpg" alt="Memory Photo 9">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="450">
+                <img src="img/voice call.jpg" alt="Memory Photo 10">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="500">
+                <img src="img/nobar.jpg" alt="Memory Photo 11">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="550">
+                <img src="img/gaming.jpg" alt="Memory Photo 12">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="600">
+                <img src="img/holding hands.jpg" alt="Memory Photo 13">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="650">
+                <img src="img/gift.jpg" alt="Memory Photo 14">
+            </div>
+            <div class="polaroid-frame animate-on-scroll" data-delay="700">
+                <img src="img/me and you.jpg" alt="Memory Photo 15">
+            </div>
+        </div>
+    </div>
+
+    <div class="button-container">
+        <a href="third_page.html" class="return-button">Return Page</a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const frames = document.querySelectorAll('.animate-on-scroll');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const delay = entry.target.getAttribute('data-delay');
+                        setTimeout(() => {
+                            entry.target.classList.add('is-visible');
+                        }, delay);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.5
+            });
+
+            frames.forEach(frame => {
+                observer.observe(frame);
+            });
+        });
+    </script>
+</body>
+</html>

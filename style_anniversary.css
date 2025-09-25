@@ -1,0 +1,183 @@
+body {
+    background: radial-gradient(circle at center, #d182a1, #9b1c4c);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    color: #fff;
+}
+
+.container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+h1 {
+    font-family: 'Satisfy', cursive;
+    font-size: 2.5em;
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.card {
+    background-color: #a02554;
+    border: 3px solid #000;
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.card-story {
+    background-color: #950c40;
+    border: 3px solid #000;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin-bottom: 20px;
+    /* Mengubah display untuk tata letak lebih baik */
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* Menambahkan jarak antar item cerita */
+}
+
+.story-item {
+    background-color: #fff;
+    color: #4a1c3f;
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: left;
+    width: 90%;
+    box-sizing: border-box;
+
+    /* Perubahan untuk tata letak gambar dan teks */
+    display: flex;
+    flex-direction: row; /* Mengatur konten secara horizontal */
+    align-items: center; /* Menyelaraskan item di tengah secara vertikal */
+    gap: 15px; /* Jarak antara gambar dan teks */
+}
+
+.story-item img {
+    /* Mengubah lebar gambar agar sesuai dengan tata letak baru */
+    width: 40%;
+    max-width: 150px;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 0; /* Menghapus margin bawah */
+}
+
+.story-item p {
+    flex: 1; /* Memungkinkan paragraf mengambil ruang yang tersisa */
+    margin: 0;
+    line-height: 1.4;
+}
+
+.start-button {
+    background-color: #fff;
+    color: #4a1c3f;
+    border: 3px solid #000;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 20px;
+}
+
+.start-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 350px;
+}
+
+.nav-button {
+    background-color: #ab2065;
+    color: #fff;
+    border: 4px solid #400d23;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.nav-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.story-item.two-images {
+    display: flex;
+    justify-content: space-between; /* Menambahkan jarak merata antara gambar */
+    align-items: center;
+    padding: 10px;
+    width: 90%;
+    max-width: 500px;
+    box-sizing: border-box;
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 15px;
+    margin: 0 auto 20px auto; /* Memberi jarak bawah */
+}
+
+.story-item.two-images .image-wrapper {
+    flex-grow: 1; /* Memastikan ruang yang sama untuk setiap gambar */
+    max-width: 48%; /* Mengatur lebar maksimum setiap gambar */
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.story-item.two-images .image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.navigation-buttons.full-width {
+    justify-content: space-between;
+    width: 100%;
+    max-width: 500px; /* Menyesuaikan lebar kontainer agar tombol "Return Page" muat */
+}
+
+/* Menghilangkan border pada tombol "Return Page" */
+.nav-button.next-button {
+    border-radius: 50px;
+    padding: 10px 20px;
+}

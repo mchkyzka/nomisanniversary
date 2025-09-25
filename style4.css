@@ -1,0 +1,81 @@
+body {
+    background: radial-gradient(circle at center, #FFDDEA, #f98cb6);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Satisfy', cursive;
+    font-size: 3.5em;
+    font-weight: 400;
+    color: #4a1c3f; /* Mengatur warna judul secara terpisah */
+    margin-bottom: 20px;
+}
+
+.container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.card {
+    background-color: #B0002F;
+    border: 4px solid #fff;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 350px;
+    margin-bottom: 30px;
+}
+
+.idol-image {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.text-content h2 {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 10px 0;
+}
+
+.text-content p {
+    font-size: 1em;
+    line-height: 1.5;
+    color: #fff;
+    margin: 0;
+}
+
+.button {
+    background-color: #fff;
+    color: #4a1c3f;
+    border: 4px solid #B2054D;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}

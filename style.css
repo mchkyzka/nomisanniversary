@@ -1,0 +1,66 @@
+body {
+    background: radial-gradient(circle at center, #FFDDEA, #f98cb6);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    color: #000;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 4em; /* Ukuran font sesuai desain */
+    margin: 0;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #2c0808; /* Warna teks "Hey there," */
+}
+
+.love-text {
+    color: #c90b39; /* Warna teks "my love!" */
+}
+
+.subtitle {
+    font-size: 1.1em;
+    margin-top: 10px;
+    font-weight: 400;
+    color: #4a4a4a;
+}
+
+.button-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.button {
+    background-color: #fff;
+    color: #2c0808;
+    border: 4px solid #B2054D;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}

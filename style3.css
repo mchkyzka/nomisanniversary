@@ -1,0 +1,57 @@
+body {
+    background: radial-gradient(circle at center, #FFDDEA, #f98cb6);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    color: #4a1c3f;
+}
+
+h1 {
+    font-family: 'Satisfy', cursive;
+    font-size: 3.5em;
+    font-weight: 400;
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+.icon-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.icon-box {
+    background-color: #fff;
+    border: 3px solid #4a1c3f;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-box:hover {
+    transform: translateY(-5px);
+}
+
+.icon-box img {
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+}
